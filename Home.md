@@ -28,7 +28,7 @@ Defines and groups all input feature sets used for model training and evaluation
 
 ---
 
-### 3. `split_strategies.py` (in `utils/`)
+### 3. `split_strategies.py` 
 Provides methods for splitting data into train/test sets:
 - Random splits with stratification
 - Group-based splits preserving laser ID
